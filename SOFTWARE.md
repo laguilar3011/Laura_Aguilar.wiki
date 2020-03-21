@@ -6,7 +6,7 @@ La abreviatura del anglicismo software es Sw. Se utiliza la palabra sin traducir
 
 > “El conjunto de los programas de cómputo, procedimientos, reglas, documentación y datos asociados, que forman parte de las operaciones de un sistema de computación.
 
-
+![](https://www.kindpng.com/picc/m/491-4917234_softlabs-group-custom-software-development-software-testing-icon.png)
 ***
 
 # HISTORIA:
@@ -49,6 +49,7 @@ Ej: ofimáticas, para control de sistemas y automatización. industrial: softwa
 
 Un Sistema Operativo es un programa que actúa como intermediario entre el usuario y el hardware del computador y su propósito es proporcionar el entorno en el cual el usuario pueda ejecutar programas. Entonces, el objetivo principal de un Sistema Operativo es, lograr que el sistema de computación se use de manera cómoda, y el objetivo secundario es que el hardware del computador se emplee de manera eficiente.
 El Sistema Operativo (SO) es el programa o software básico de un ordenador. Las funciones básicas del Sistema Operativo son administrar los recursos del ordenador, coordinar el hardware y organizar los archivos y directorios de su sistema. Los Sistemas Operativos más utilizados son Windows, Linux y Mac. Tanto Windows como Mac vienen con un navegador integrado, Windows el navegador Internet Explorer y Mac Safari.
+![](https://4.bp.blogspot.com/-kQnCuvJWq9s/WD-p02FtqHI/AAAAAAAAAFQ/jpBW0Z64fMEymPGm5G4yC41N18T7LtB0wCLcB/s640/iconos-multiplataforma.png)
 
 ### ¿Cómo se utiliza un Sistema Operativo?
 
@@ -90,6 +91,7 @@ Un motor de base de datos es el servicio principal para almacenar, procesar y pr
 Puede usar el motor de base de datos para crear valga la redundancia "bases de datos" relacionadas para el procesamiento de transacciones en línea o Datos de procesamiento analíticos en línea. 
 Se pueden crear tablas para almacenar datos y objetos de bases de datos como por ejemplo índices, vistas y procesamiento almacenados para ver administrar y protejer los datos, puede usar SQL Server magnament studio para administrar los objetos de bases de datos y SQL Server profiler para capturar eventos de servidor. 
 Para resumir, una base de datos son conjuntos de datos pertenecientes a un mismo contexto; Cada base de datos se compone de una o más tablas que guarda un conjunto de datos que están relacionadas entre el; cada tabla tiene una o más columnas y filas. 
+![](https://howdoyouexpress.files.wordpress.com/2010/02/mapa-gestores-de-bases-de-datos1.png)
 
 # CARACTERISTICAS 
 
