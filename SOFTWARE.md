@@ -4,11 +4,12 @@ Software es todo equipo o soporte lógico (intangible) de un sistema informáti
 La abreviatura del anglicismo software es Sw. Se utiliza la palabra sin traducir porque está admitida por la Real Academia Española. Por su parte, el Insituto de Ingeniería Eléctrica y Electrónica define software como:
 
 
-> “El conjunto de los programas de cómputo, procedimientos, reglas, documentación y datos asociados, que forman parte de las operaciones de un sistema de computación".
+> “El conjunto de los programas de cómputo, procedimientos, reglas, documentación y datos asociados, que forman parte de las operaciones de un sistema de computación.
+
 
 ***
 
-# HISTORIA: 
+# HISTORIA:
 
 La primera teoría sobre el Software fue propuesta por Alan Turing en su ensayo de 1935 sobre números computables, con una aplicación destinada a la toma de decisiones. El término "Software" fue utilizado por primera vez de forma escrita por John W. Tukey en 1958.
 La ingeniería de Software dio su aparición en los años 1950 y a principios de 1960. Los programadores sabían sobre los ingenieros civiles, eléctricos y de computadores... pero que podrían saber de la ingeniería de Software?
@@ -80,6 +81,34 @@ Un usuario normalmente interactúa con el sistema operativo a través de un sist
 * Permite que se puedan compartir el hardware y los datos entre los usuarios.
 
 * Evita que otros usuario interfieran: El Sistema Operativo evita que los usuarios se bloqueen entre ellos, informándoles si esa aplicación esta siendo ocupada por otro usuario.
+
+***
+
+# BASE DE DATOS 
+
+Un motor de base de datos es el servicio principal para almacenar, procesar y proteger datos. El motor de base de datos proporciona acceso controlado y procesamiento de interacciones rápidas para poder cumplir con los requisitos de las aplicaciones consumidoras más exigentes de X empresa.
+Puede usar el motor de base de datos para crear valga la redundancia "bases de datos" relacionadas para el procesamiento de transacciones en línea o Datos de procesamiento analíticos en línea. 
+Se pueden crear tablas para almacenar datos y objetos de bases de datos como por ejemplo índices, vistas y procesamiento almacenados para ver administrar y protejer los datos, puede usar SQL Server magnament studio para administrar los objetos de bases de datos y SQL Server profiler para capturar eventos de servidor. 
+Para resumir, una base de datos son conjuntos de datos pertenecientes a un mismo contexto; Cada base de datos se compone de una o más tablas que guarda un conjunto de datos que están relacionadas entre el; cada tabla tiene una o más columnas y filas. 
+
+# CARACTERISTICAS 
+
+* Independencia de los Datos. Es decir, que los datos no dependen del programa y por tanto cualquier aplicación puede hacer uso de los datos.
+
+
+* Reducción de la Redundancia. Llamamos redundancia a la existencia de duplicación de los datos, al reducir ésta al máximo conseguimos un mayor aprovechamiento del espacio y además evitamos que existan inconsistencias entre los datos. Las inconsistencias se dan cuando nos encontramos con datos contradictorios.
+
+
+* Seguridad. Un SBD debe permitir que tengamos un control sobre la seguridad de los datos.
+
+
+* Se visualiza normalmente como una tabla de una hoja de cálculo, en la que los registros son las filas y las columnas son los campos, o como un formulario.
+
+
+* Permite realizar un listado de la base de datos.
+
+
+* Permiten la programación a usuarios avanzados.
 
 
 
